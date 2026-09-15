@@ -102,6 +102,7 @@ body::before {
 .divider::after  { --origin: left; }
 .divider.in::before, .divider.in::after { transform: scaleX(1); }
 .divider .mark { width: 22px; height: 28px; display: block;
+  flex: none;
   -webkit-mask: url("logo-mark.png") center / contain no-repeat;
           mask: url("logo-mark.png") center / contain no-repeat;
   background: var(--noyer); opacity: 0; transform: rotate(-8deg) scale(.7);
@@ -352,7 +353,8 @@ section { position: relative; }
   text-transform: uppercase;
 }
 .brand .mark {
-  width: 28px; height: 36px; display: block;
+  width: 33px; height: 42px; display: block;
+  flex: none;
   -webkit-mask: url("logo-mark.png") center / contain no-repeat;
           mask: url("logo-mark.png") center / contain no-repeat;
   background: currentColor;
@@ -362,11 +364,11 @@ section { position: relative; }
 .brand-name { font-size: 17px; letter-spacing: 0.32em; font-family: var(--font-body); font-weight: 500; }
 @media (min-width: 1280px) {
   .brand { gap: 18px; }
-  .brand .mark { width: 36px; height: 46px; }
+  .brand .mark { width: 43px; height: 55px; }
   .brand-name { font-size: 19px; letter-spacing: 0.36em; }
 }
 @media (min-width: 1600px) {
-  .brand .mark { width: 42px; height: 54px; }
+  .brand .mark { width: 50px; height: 64px; }
   .brand-name { font-size: 21px; }
 }
 
